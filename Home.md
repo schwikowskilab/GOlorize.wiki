@@ -49,3 +49,18 @@ Pressing the Auto­Colors button generates automatically a color­coding for the
 ![GOlorize panel with color coding](https://github.com/schwikowskilab/GOlorize/wiki/files/goloAction1.png)
 
 The above layout shows that while the color ­coding can efficiently facilitate the visual interpretation of the class information, it is in many cases not enough for discovering whether or not the network contains a GO class structure superimposed on the underlying connection structure.
+
+
+## Step 5 –  Lay outing with GO classes
+
+
+Our modified force­directed layout algorithm finds the placement of the nodes based on both their connection structure (the original edges) and class structure (the selected GO categories). Globally, the operation of the class­directed layout algorithm is organized through the following three phases:
+
+
+1. Initial node placement using force­directed optimization, where in addition to the standard attractive forces between each connected node, an extra attractive force is applied to the nodes belonging to the same class. The extra attraction is directed by adding virtual edges between class members and a virtual class node representing the particular class. This phase finds good initial positions for the class nodes.
+2. Subsequent separation of the classes by moving the class nodes in the same proportion away
+from the center of gravity of all nodes. This phase aims at providing maximal distinction between the different classes, while still preserving the relative placement of the nodes obtained in the initial layout phase.
+3. Final layout phase uses the same force­directed optimization process as in the step 1, but with class nodes fixed to the positions determined in the step 2. The aim of the step is to fine­tune the placement of the actual nodes. Neither the virtual edges nor the class nodes are shown in the final visualization.
+
+
+In the Layout tab, the user can specify the parameters of the above layout algorithm. The two key parameters are the strength of the attraction within a class in the layout phase 3 (termed Intra­Group Attraction 2) and the extent of which the class nodes are moved in the separation step 2 (Inter­Group Distance).  The example layout shown below corresponds to the default values of these two parameters (3 and 10), after pressing the Layout button. Again, the results can be different between two Cytoscape sessions, and even within the same session, due to random starting positions and movements.
