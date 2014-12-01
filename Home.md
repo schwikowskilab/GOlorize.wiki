@@ -38,3 +38,14 @@ Clicking on he GO Term ID number (the first column below) in the Selected tab op
 
 ![GOlorize panel](https://github.com/schwikowskilab/GOlorize/wiki/files/golo2.png)
 
+## Step 4 – Coloring the selected nodes
+
+
+If desired, the visualization can be focused only on the neighborhood of the selected categories by node selection mechanisms. The Select nodes button applies to the categories with the left­most check­boxes selected. In the example, we have selected all the nodes from the galFiltered network that belong to the seven categories, as well as their first neighbors, and added them into a new network (a subnetwork with 184 nodes and 181 edges).
+
+
+Pressing the Auto­Colors button generates automatically a color­coding for the selected node classes. Alternatively, the user can manually choose the color of choice for each GO category. Due to hierarchical organization of the categories, each node can belong to none, unique or several classes. The unclassified nodes have the default node color of Cytoscape visualization, adjustable in Set Visual Style menu item.  If a node belongs to several classes, a convenient pie coloring is applied. The user can also specify whether coloring is applied to all nodes in the network view or to selected nodes only.
+
+![GOlorize panel with color coding](https://github.com/schwikowskilab/GOlorize/wiki/files/goloAction1.png)
+
+The above layout shows that while the color ­coding can efficiently facilitate the visual interpretation of the class information, it is in many cases not enough for discovering whether or not the network contains a GO class structure superimposed on the underlying connection structure.
