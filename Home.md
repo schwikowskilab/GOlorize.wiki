@@ -5,3 +5,23 @@
 
 ## Step 1 ­ Starting the App
 
+
+Start Cytoscape, version 3.2+, and use the _File_ menu from the Cytoscape main window to import the example network galFiltered.xgmml from the sampleData folder. Select **GOlorize** from the Cytoscape _Apps_ menu to start the interactive layout process. There are two modes how to define the node classes being used in the network visualization. The default mode corresponds to finding overrepresented GO categories in the selected network using BiNGO, whereas the alternative  mode  allows  the  user  to  define  the  node  classes  based  on  other  attributes,  such  as expression data, or attributes imported from external files. The default mode is demonstrated in detail in Steps 2-­5, and some illustrative examples of the attribute­based class definitions are given in Step 6.
+
+
+## Step 2 – Using the BiNGO settings
+
+
+Select a cluster of nodes in the network view, indicated in yellow nodes, which will be used as an input in the determination of GO categories that are statistically overrepresented in the network (see an example screen­shot below).  Click on the Start BiNGO button in the **GOlorize** window.
+
+![Selected network](https://github.com/schwikowskilab/GOlorize/wiki/files/selection.png)
+
+The BiNGO Settings panel pops up. In this panel, the user can specify several parameters for the GO over­representation analysis, such as the type of a statistical test and multiple testing correction used, as well as the significance level, e.g. p<0.05, which controls the number of enriched categories that will be outputted. For more information about the BiNGO settings and its operation, please see the [BiNGO manual] ( http://www.psb.ugent.be/cbd/papers/BiNGO/manual.htm). The particular selections for our example case are shown below. Press Start BiNGO button to proceed the example.
+
+![Bingo panel](https://github.com/schwikowskilab/GOlorize/wiki/files/bingo.png)
+
+## Step 3 – Choosing the GO categories
+
+
+Having parsed the annotations and calculated the tests and their corrections, the BiNGO results appear in the **GOlorize** tab named after the BiNGO Settings Cluster name (Bingo Cluster 1 in the example below). This table lists the GO categories overrepresented in the selected subnetwork. The columns include the GO­ ID  term  of  the  category  and  its  description,  along  with  the  original  and  corrected  statistical significances (p­val and corr p­value), the number of nodes in the selected subnetwork and in the complete annotation that belong to the particular category (cluster freq and total freq), and the node IDs annotated to the category (either directly or to its parent categories).
+
