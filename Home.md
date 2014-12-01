@@ -16,7 +16,7 @@ Select a cluster of nodes in the network view, indicated in yellow nodes, which 
 
 ![Selected network](https://github.com/schwikowskilab/GOlorize/wiki/files/selection.png)
 
-The BiNGO Settings panel pops up. In this panel, the user can specify several parameters for the GO over­representation analysis, such as the type of a statistical test and multiple testing correction used, as well as the significance level, e.g. p<0.05, which controls the number of enriched categories that will be outputted. For more information about the BiNGO settings and its operation, please see the [BiNGO manual] ( http://www.psb.ugent.be/cbd/papers/BiNGO/manual.htm). The particular selections for our example case are shown below. Press Start BiNGO button to proceed the example.
+The BiNGO Settings panel pops up. In this panel, the user can specify several parameters for the GO over­representation analysis, such as the type of a statistical test and multiple testing correction used, as well as the significance level, e.g. p<0.05, which controls the number of enriched categories that will be outputted. For more information about the BiNGO settings and its operation. The particular selections for our example case are shown below. Press Start BiNGO button to proceed the example.
 
 ![Bingo panel](https://github.com/schwikowskilab/GOlorize/wiki/files/bingo.png)
 
@@ -24,4 +24,17 @@ The BiNGO Settings panel pops up. In this panel, the user can specify several pa
 
 
 Having parsed the annotations and calculated the tests and their corrections, the BiNGO results appear in the **GOlorize** tab named after the BiNGO Settings Cluster name (Bingo Cluster 1 in the example below). This table lists the GO categories overrepresented in the selected subnetwork. The columns include the GO­ ID  term  of  the  category  and  its  description,  along  with  the  original  and  corrected  statistical significances (p­val and corr p­value), the number of nodes in the selected subnetwork and in the complete annotation that belong to the particular category (cluster freq and total freq), and the node IDs annotated to the category (either directly or to its parent categories).
+
+![GOlorize panel](https://github.com/schwikowskilab/GOlorize/wiki/files/golo1.png)
+
+The user can choose the categories that will be applied in the layout by checking the corresponding rows. It is also possible to select categories from multiple overrepresentation analyses, by re­starting the  BiNGO again from the **GOlorize** panel, perhaps with different ontologies or parameter settings. Each BiNGO run is identified by its name in the tab list. The ontology being used is displayed above the categories (GO Biological Process of Saccharomyces cerevisiae ontology in the example case). After checking the categories of interest, press the Validate button and click the Selected tab.
+
+
+In the Selected tab, all the GO categories selected from the BiNGO result(s) are shown. In this panel, the user can also manually add arbitrary GO categories by pressing the Add GO category button and typing the corresponding ID terms. In our example case, we have selected rather arbitrarily seven GO categories (shown below), which will be used in the network visualization process. Although class overlapping is allowed, we recommend not use more than 6 terms per node. It may be beneficial to select the categories of interest from the the higher­level terms, rather than using very broad categories.
+
+
+Clicking on he GO Term ID number (the first column below) in the Selected tab opens an AmiGO web page for the particular GO category. The page contains a detailed view of information on the GO annotation and it also allows the user to browse, query and visualize the cross­links between the selected category and other available data from GO. The icons below the Layout column (V) indicate whether or not the corresponding categories will be used in the layout process, and the last column (X) can be used to exclude the categories from the subsequent node coloring and placement steps.
+
+
+![GOlorize panel](https://github.com/schwikowskilab/GOlorize/wiki/files/golo2.png)
 
