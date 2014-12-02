@@ -6,7 +6,7 @@
 ## Step 1 ­ Starting the App
 
 
-Start Cytoscape, version 3.2+, and use the _File_ menu from the Cytoscape main window to import the example network galFiltered.xgmml from the sampleData folder. Select **GOlorize** from the Cytoscape _Apps_ menu to start the interactive layout process. There are two modes how to define the node classes being used in the network visualization. The default mode corresponds to finding overrepresented GO categories in the selected network using BiNGO, whereas the alternative  mode  allows  the  user  to  define  the  node  classes  based  on  other  attributes,  such  as expression data, or attributes imported from external files. The default mode is demonstrated in detail in Steps 2-­5, and some illustrative examples of the attribute­based class definitions are given in Step 6.
+Start Cytoscape, version 3.2+, and use the _File_ menu from the Cytoscape main window to import the example network galFiltered.xgmml from the sampleData folder. Select **GOlorize** from the Cytoscape _Apps_ menu to start the interactive layout process. There are two modes how to define the node classes being used in the network visualization. The default mode corresponds to finding overrepresented GO categories in the selected network using BiNGO, whereas the alternative  mode  allows  the  user  to  define  the  node  classes  based  on  other  attributes,  such  as expression data, or attributes imported from external files. The default mode is demonstrated in detail in Steps 2-­5.
 
 
 ## Step 2 – Using the BiNGO settings
